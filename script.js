@@ -1,0 +1,1 @@
+async function converter(){let v=parseFloat(document.getElementById('valor').value);let r=await fetch('https://economia.awesomeapi.com.br/json/last/BRL-USD');let d=await r.json();let c=parseFloat(d.BRLUSD.bid);document.getElementById('res').textContent='USD ' + (v*c).toFixed(2)}
